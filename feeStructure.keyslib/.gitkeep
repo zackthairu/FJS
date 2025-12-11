@@ -1,0 +1,5 @@
+fortress_school_app/       <-- root
+├── pubspec.yaml
+└── lib/
+    ├── main.dart
+    └── student.dart
